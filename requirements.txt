@@ -1,0 +1,21 @@
+# --- CORE AI FRAMEWORK ---
+langchain
+langchain-ollama
+langchain-community
+ollama
+
+# --- DATABASE (GRAPH & VECTOR) ---
+neo4j
+
+# --- INGESTION (HIGH-RES PDF & VISION) ---
+# 'unstructured' with pdf extras enables the computer vision strategy
+unstructured[pdf]
+pdf2image
+pytesseract
+pillow
+pypdf
+
+# --- DATA HANDLING ---
+pandas
+numpy
+requests
